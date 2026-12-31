@@ -1,0 +1,49 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Cap,DejaVu Sans,64,&H00FFFFFF,&H0000FFFF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,5,2,2,60,60,190,1
+Style: Lab,DejaVu Sans,40,&H0000E5FF,&H0000FFFF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,4,2,2,60,60,300,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.30,0:00:04.24,Lab,,0,0,0,,RARA
+Dialogue: 1,0:00:00.30,0:00:01.50,Cap,,0,0,0,,Selamat sore pemirsa!
+Dialogue: 1,0:00:01.50,0:00:02.85,Cap,,0,0,0,,Rara melaporkan langsung
+Dialogue: 1,0:00:02.85,0:00:03.86,Cap,,0,0,0,,dari jalan paling
+Dialogue: 1,0:00:03.86,0:00:04.24,Cap,,0,0,0,,macet!
+Dialogue: 0,0:00:04.69,0:00:06.81,Lab,,0,0,0,,RARA
+Dialogue: 1,0:00:04.69,0:00:05.71,Cap,,0,0,0,,Bang, sudah berapa
+Dialogue: 1,0:00:05.71,0:00:06.81,Cap,,0,0,0,,lama terjebak macet?
+Dialogue: 0,0:00:07.23,0:00:10.07,Lab,,0,0,0,,BANG OJOL
+Dialogue: 1,0:00:07.23,0:00:08.00,Cap,,0,0,0,,Dua jam, Mbak!
+Dialogue: 1,0:00:08.00,0:00:08.88,Cap,,0,0,0,,Motor saya sampai
+Dialogue: 1,0:00:08.88,0:00:09.73,Cap,,0,0,0,,hafal plat mobil
+Dialogue: 1,0:00:09.73,0:00:10.07,Cap,,0,0,0,,depan!
+Dialogue: 0,0:00:10.72,0:00:12.83,Lab,,0,0,0,,RARA
+Dialogue: 1,0:00:10.72,0:00:12.13,Cap,,0,0,0,,Waduh! Orderan Abang
+Dialogue: 1,0:00:12.13,0:00:12.83,Cap,,0,0,0,,bagaimana?
+Dialogue: 0,0:00:13.25,0:00:15.43,Lab,,0,0,0,,BANG OJOL
+Dialogue: 1,0:00:13.25,0:00:13.99,Cap,,0,0,0,,Batal tiga kali!
+Dialogue: 1,0:00:13.99,0:00:14.87,Cap,,0,0,0,,Penumpang jalan kaki
+Dialogue: 1,0:00:14.87,0:00:15.43,Cap,,0,0,0,,lebih cepat!
+Dialogue: 0,0:00:15.98,0:00:18.86,Lab,,0,0,0,,RARA
+Dialogue: 1,0:00:15.98,0:00:16.88,Cap,,0,0,0,,Eh, bus saya
+Dialogue: 1,0:00:16.88,0:00:18.18,Cap,,0,0,0,,datang! Saya duluan
+Dialogue: 1,0:00:18.18,0:00:18.86,Cap,,0,0,0,,ya, Bang!
+Dialogue: 0,0:00:19.20,0:00:21.35,Lab,,0,0,0,,BANG OJOL
+Dialogue: 1,0:00:19.20,0:00:20.17,Cap,,0,0,0,,Mbak, jangan lari!
+Dialogue: 1,0:00:20.17,0:00:20.96,Cap,,0,0,0,,Semua juga mau
+Dialogue: 1,0:00:20.96,0:00:21.35,Cap,,0,0,0,,pulang!
+Dialogue: 0,0:00:22.20,0:00:25.59,Lab,,0,0,0,,RARA
+Dialogue: 1,0:00:22.20,0:00:23.53,Cap,,0,0,0,,Ternyata busnya ikut
+Dialogue: 1,0:00:23.53,0:00:24.76,Cap,,0,0,0,,macet. Tetap sabar
+Dialogue: 1,0:00:24.76,0:00:25.59,Cap,,0,0,0,,ya, pemirsa!
+Dialogue: 0,0:00:26.04,0:00:28.30,Lab,,0,0,0,,BANG OJOL
+Dialogue: 1,0:00:26.04,0:00:27.19,Cap,,0,0,0,,Hahaha! Selamat datang
+Dialogue: 1,0:00:27.19,0:00:27.99,Cap,,0,0,0,,di klub macet,
+Dialogue: 1,0:00:27.99,0:00:28.30,Cap,,0,0,0,,Mbak!

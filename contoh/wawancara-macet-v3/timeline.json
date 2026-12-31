@@ -1,0 +1,56 @@
+[
+ {
+  "sp": "rara",
+  "text": "Selamat sore pemirsa! Rara melaporkan langsung dari jalan paling macet!",
+  "start": 0.3,
+  "end": 4.242
+ },
+ {
+  "sp": "rara",
+  "text": "Bang, sudah berapa lama terjebak macet?",
+  "start": 4.692,
+  "end": 6.814
+ },
+ {
+  "sp": "ojol",
+  "text": "Dua jam, Mbak! Motor saya sampai hafal plat mobil depan!",
+  "start": 7.234,
+  "end": 10.068
+ },
+ {
+  "sp": "rara",
+  "text": "Waduh! Orderan Abang bagaimana?",
+  "start": 10.718,
+  "end": 12.829
+ },
+ {
+  "sp": "ojol",
+  "text": "Batal tiga kali! Penumpang jalan kaki lebih cepat!",
+  "start": 13.249,
+  "end": 15.426
+ },
+ {
+  "sp": "rara",
+  "text": "Eh, bus saya datang! Saya duluan ya, Bang!",
+  "start": 15.976,
+  "end": 18.855
+ },
+ {
+  "sp": "ojol",
+  "text": "Mbak, jangan lari! Semua juga mau pulang!",
+  "start": 19.205,
+  "end": 21.35
+ },
+ {
+  "sp": "rara",
+  "text": "Ternyata busnya ikut macet. Tetap sabar ya, pemirsa!",
+  "start": 22.2,
+  "end": 25.59
+ },
+ {
+  "sp": "ojol",
+  "text": "Hahaha! Selamat datang di klub macet, Mbak!",
+  "start": 26.04,
+  "end": 28.295
+ }
+]
